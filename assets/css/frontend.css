@@ -1,0 +1,20 @@
+.wm-b2b-spec-download {
+	margin: 0 0 12px;
+}
+
+.wm-b2b-spec-download--summary {
+	margin: 8px 0 12px;
+}
+
+.wm-b2b-spec-download__button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 0.62rem 1.2rem;
+	border-color: var(--wm-primary);
+	background: #fff;
+	color: var(--wm-primary-strong);
+	font-weight: 700;
+	text-decoration: none;
+}
